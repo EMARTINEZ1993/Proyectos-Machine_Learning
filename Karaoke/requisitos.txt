@@ -1,0 +1,8 @@
+Python (lenguaje principal).
+Librosa (procesamiento de audio, extracción de tono).
+PyAudio / Sounddevice (grabación de audio en tiempo real).
+NumPy / SciPy (cálculos matemáticos).
+Matplotlib / Streamlit (visualización opcional).
+Machine Learning (opcional para mejorar la detección de voz).
+
+pip install librosa pyaudio numpy scipy matplotlib sounddevice

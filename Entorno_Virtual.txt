@@ -1,0 +1,62 @@
+
+### Instalación y ejecución del proyecto
+
+Este proyecto funciona correctamente con **Python versión 3.10 o 3.11**.
+Por esta razón, primero debemos verificar qué versiones de Python tenemos instaladas en el computador.
+
+#### 1. Verificar las versiones de Python instaladas
+
+En la terminal (PowerShell o CMD) ejecutar:
+
+```bash
+py -0
+```
+
+Este comando mostrará todas las versiones de Python disponibles en el sistema.
+
+---
+
+#### 2. Crear un entorno virtual con Python 3.10
+
+Ubicado en la carpeta del proyecto, ejecutar:
+
+```bash
+py -3.10 -m venv venv
+```
+
+Esto creará un entorno virtual llamado **venv** usando Python 3.10.
+
+---
+
+#### 3. Activar el entorno virtual
+
+```bash
+venv\Scripts\activate
+```
+
+Cuando el entorno esté activo, la terminal mostrará algo como:
+
+```
+(venv) C:\ruta\del\proyecto>
+```
+
+---
+
+#### 4. Instalar las dependencias del proyecto
+
+```bash
+pip install -r requirements.txt
+```
+
+Este comando instalará automáticamente todas las librerías necesarias para ejecutar el proyecto, como:
+
+* OpenCV
+* MediaPipe
+* Pygame
+
+---
+
+#### 5. Ejecutar el proyecto
+
+Una vez instaladas las dependencias, ya puedes ejecutar el archivo principal del programa.
+
